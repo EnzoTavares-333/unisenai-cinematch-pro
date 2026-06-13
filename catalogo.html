@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineMatch Pro — Minha Videoteca</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav>
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">
+        🎬 <span>CineMatch</span>Pro
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Cadastrar</a></li>
+        <li><a href="catalogo.html" class="active">Videoteca</a></li>
+        <li>
+          <a href="https://www.imdb.com/chart/top/" target="_blank" rel="noopener noreferrer">
+            Sugestões ↗
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN ===== -->
+  <main class="catalog-main">
+
+    <!-- Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Minha <em>Videoteca</em></h1>
+        <p>Todos os filmes que você catalogou, em um só lugar.</p>
+      </div>
+    </section>
+
+    <!-- Painel de Estatísticas -->
+    <aside class="stats-panel container" aria-label="Painel de estatísticas da videoteca">
+      <div class="stat-item">
+        <span class="stat-label">Total de Filmes</span>
+        <span class="stat-value" id="stat-total">0</span>
+        <span class="stat-sub">na coleção</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Minutos Assistidos</span>
+        <span class="stat-value" id="stat-minutos">0</span>
+        <span class="stat-sub">em conteúdo</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Horas Totais</span>
+        <span class="stat-value" id="stat-horas">0</span>
+        <span class="stat-sub">de entretenimento</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Nota Média</span>
+        <span class="stat-value" id="stat-media">—</span>
+        <span class="stat-sub">avaliação geral</span>
+      </div>
+    </aside>
+
+    <!-- Filtros -->
+    <section class="filter-bar container" aria-label="Filtros da videoteca">
+      <input
+        type="text"
+        id="filtro-titulo"
+        placeholder="🔍 Buscar filme..."
+        aria-label="Buscar por título"
+      />
+      <select id="filtro-genero" aria-label="Filtrar por gênero">
+        <option value="">Todos os gêneros</option>
+        <option value="Ação">Ação</option>
+        <option value="Aventura">Aventura</option>
+        <option value="Animação">Animação</option>
+        <option value="Comédia">Comédia</option>
+        <option value="Drama">Drama</option>
+        <option value="Ficção Científica">Ficção Científica</option>
+        <option value="Terror">Terror</option>
+        <option value="Suspense">Suspense</option>
+        <option value="Romance">Romance</option>
+        <option value="Documentário">Documentário</option>
+        <option value="Crime">Crime</option>
+        <option value="Fantasia">Fantasia</option>
+      </select>
+    </section>
+
+    <!-- Grid de Filmes -->
+    <section class="catalog-section container" aria-label="Catálogo de filmes">
+      <div class="catalog-grid" id="catalog-grid">
+        <!-- Cards injetados via display.js -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal Trailer -->
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modal-titulo">Trailer</h2>
+        <button class="modal-close" id="modal-close" aria-label="Fechar modal">✕</button>
+      </div>
+      <iframe
+        class="modal-iframe"
+        id="modal-iframe"
+        src=""
+        title="Trailer do filme"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>CineMatch Pro © 2026 — SENAI Ribeirão Preto · DEWFE</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/display.js"></script>
+</body>
+</html>
